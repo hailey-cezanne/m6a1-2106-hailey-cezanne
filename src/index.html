@@ -3,67 +3,122 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MonsterMatch - Profile</title>
+  <title>MonsterMatch</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 
-<!--
-  Module 6 - Activity 1 - Midterm Build: One Page, Three Modules
-  OPEN BOOK. Use the m4, m5 and m6 lecture decks and MDN.
-
-  Build ONE dating-app style profile page here, styled from styles.css. The
-  subject is yours (a monster, a pet, a made-up person) - keep it school-friendly.
-  It has to show off all three midterm modules on this one screen:
-
-    Module 4 (graphic design):  a polished profile CARD - rounded corners, a
-                                box-shadow, a gradient or a filter, text-shadow.
-    Module 5 (tables + forms):  a small details TABLE (the profile "vitals") and
-                                a "create your profile" FORM with a label on every
-                                field and some native validation (required, email).
-    Module 6 (motion):          a transition on a :hover state (the card lifts,
-                                buttons respond) and a @keyframes ANIMATION
-                                (e.g. a pulsing "Like" button).
-
-  The frame below marks the four pieces - fill each one in, then style it all in
-  styles.css. Delete the TODO comments as you finish them.
--->
-
 <body>
+
   <header class="site-header">
-    <!-- TODO: a title/logo for your app, and maybe a tagline -->
+    <h1>MonsterMatch</h1>
+    <p>Find someone who matches your strange.</p>
   </header>
 
   <main>
 
-    <!-- 1) THE PROFILE CARD  (Module 4 - make this the designed centrepiece) -->
+    <!-- PROFILE CARD -->
     <section class="profile">
       <article class="card">
-        <!-- TODO: a photo (an <img>, or a styled block), the person/monster's
-             name and age, and the Like / Nope buttons live here.
-             In styles.css give .card: border-radius, box-shadow, a gradient or
-             filter, and (m6) a hover lift + a @keyframes pulse on the Like button. -->
+        <div class="monster-image">
+          <img 
+              src="image1/Monster-High-Logo-2010.png"
+              alt="MonsterMatch Logo"
+              >
+        </div>
+
+        <h2>Cleo de Nile</h2>
+        <p class="location">Egypts</p>
+
+        <p class="bio">
+          LF snakepokes. Go away if you can't handle icons!
+        </p>
+
+        <div class="buttons">
+          <button class="nope-button" type="button">Nope</button>
+          <button class="like-button" type="button">Like</button>
+        </div>
       </article>
     </section>
 
-    <!-- 2) THE VITALS TABLE  (Module 5 - tables) -->
+    <!-- VITALS TABLE -->
     <section class="vitals">
-      <!-- TODO: a <table> with a <thead> (2+ <th>) and a <tbody> of rows like
-           Age / Height / Location / Star sign / Looking for.
-           In styles.css use border-collapse and tidy spacing. -->
+      <h2>Monster Vitals</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Detail</th>
+            <th>Information</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Age</td>
+            <td> 5,842 years old</td>
+          </tr>
+          <tr>
+            <td>Height</td>
+            <td>5'9</td>
+          </tr>
+          <tr>
+            <td>Location</td>
+            <td>Egypt</td>
+          </tr>
+          <tr>
+            <td>Star Sign</td>
+            <td>Libra</td>
+          </tr>
+          <tr>
+            <td>Looking For</td>
+            <td>A monster that would turn people to stone with their charm.</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
-    <!-- 3) THE CREATE-PROFILE FORM  (Module 5 - forms) -->
+    <!-- CREATE PROFILE FORM -->
     <section class="signup">
-      <!-- TODO: a <form> where EVERY field has its own <label>. Include at least:
-           a text input (name), an <input type="email">, an <input type="number">
-           (age), a <textarea> (bio), a <select> or radio/checkbox choice, and a
-           submit button. Mark the important fields required. -->
+      <h2>Create Your Monster Profile</h2>
+
+      <form>
+        <label for="name">Monster Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Monster Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age" min="18" required>
+
+        <label for="type">Monster Type</label>
+        <select id="type" name="type" required>
+          <option value="">Choose one</option>
+          <option>Furry Monster</option>
+          <option>Ghost Monster</option>
+          <option>Shadow Monster</option>
+          <option>Sea Monster</option>
+        </select>
+
+        <label for="bio">Monster Bio</label>
+        <textarea
+          id="bio"
+          name="bio"
+          placeholder="Tell us something scary about yourself..."
+          required
+        ></textarea>
+
+        <button class="submit-button" type="submit">
+          Join MonsterMatch
+        </button>
+      </form>
     </section>
 
   </main>
 
   <footer class="site-footer">
-    <!-- TODO: a small footer line -->
+    <p>MonsterMatch © 2026</p>
   </footer>
+
 </body>
 </html>
